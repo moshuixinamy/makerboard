@@ -1,0 +1,43 @@
+{
+  "name": "makerboard",
+  "version": "1.0.0",
+  "description": "MakerBoard - 中国独立创业者和科技发烧友的新品发布与发现平台",
+  "main": "server/index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server:dev\" \"npm run client:dev\"",
+    "server:dev": "cd server && npm run dev",
+    "client:dev": "cd client && npm run dev",
+    "build": "npm run client:build && npm run server:build",
+    "client:build": "cd client && npm run build",
+    "server:build": "cd server && npm run build",
+    "start": "npm run server:start",
+    "server:start": "cd server && npm run start",
+    "db:setup": "psql -f database_schema.sql",
+    "lint": "npm run client:lint && npm run server:lint",
+    "client:lint": "cd client && npm run lint",
+    "server:lint": "cd server && npm run lint",
+    "test": "npm run client:test && npm run server:test",
+    "client:test": "cd client && npm run test",
+    "server:test": "cd server && npm run test"
+  },
+  "keywords": [
+    "product-hunt",
+    "maker",
+    "startup",
+    "discovery",
+    "china"
+  ],
+  "author": "MakerBoard Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-org/makerboard.git"
+  }
+}
